@@ -1,5 +1,5 @@
 [project]
-name = "dev-kit-mcp-server"
+name = "iflow-mcp_dev-kit-mcp-server"
 dynamic = ["version"]
 description = "A Model Context Protocol server for turning repositories into navigable MCP systems"
 authors = [
